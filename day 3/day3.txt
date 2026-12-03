@@ -1,0 +1,198 @@
+Microsoft Windows [Version 10.0.28000.3620]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Lenovo>cd C:\Users\Lenovo\Downloads\demo
+
+C:\Users\Lenovo\Downloads\demo>python
+Python 3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> f = open("main.txt", "r" , encoding="utf=8")
+>>> content = f.read()
+>>> print(content)
+this is a demo file
+
+>>> f = open("data.txt", "r")
+Traceback (most recent call last):
+  File "<python-input-3>", line 1, in <module>
+    f = open("data.txt", "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'data.txt'
+>>> f = open("main.txt", "r")
+>>> line1 = f.read()
+>>> print(line1)
+this is a demo file
+
+>>> f = open("main.txt", "r")
+>>> line2 = f.read()
+>>> print(line2)
+this is a demo file
+this is 2nd line
+this is 3rd line
+
+>>> f = open("main.txt", "r")
+>>> line1 = f.read()
+>>> line2 = f.read()
+>>> print(line1,line2)
+this is a demo file
+this is 2nd line
+this is 3rd line
+
+>>> f = open("fruits_collection.txt", "r")
+Traceback (most recent call last):
+  File "<python-input-14>", line 1, in <module>
+    f = open("fruits_collection.txt", "r")
+FileNotFoundError: [Errno 2] No such file or directory: 'fruits_collection.txt'
+>>> f = open("fruits_colllection.txt", "r")
+>>> line1 = f.read()
+>>> line2 = f.read()
+>>> print(line1,line2)
+apple
+banana
+orange
+mango
+papaya
+
+>>> f = open("fruits_colllection.txt", "r")
+>>> line1 = f.read()
+>>> line2 = f.read()
+>>> print(line1,line2)
+apple
+banana
+orange
+mango
+papaya
+
+>>> f = open("fruits_colllection.txt", "r")
+>>> line1 = f.read()
+>>> line2 = f.raed()
+Traceback (most recent call last):
+  File "<python-input-25>", line 1, in <module>
+    line2 = f.raed()
+            ^^^^^^
+AttributeError: '_io.TextIOWrapper' object has no attribute 'raed'
+>>> f = open("fruits_colllection.txt", "r")
+>>> line1 = f.read()
+>>> print(line1)
+apple
+banana
+orange
+mango
+papaya
+
+>>> f = open("fruits_colllection.txt", "r")
+>>> line1 = f.read(liine1)
+Traceback (most recent call last):
+  File "<python-input-30>", line 1, in <module>
+    line1 = f.read(liine1)
+                   ^^^^^^
+NameError: name 'liine1' is not defined. Did you mean: 'line1'?
+>>> f = open("fruits_colllection.txt", "r")
+>>> line1 = f.readline()
+>>> print(line1)
+apple
+
+>>> f = open("output.txt" "w" , encoding="utf-8")
+Traceback (most recent call last):
+  File "<python-input-34>", line 1, in <module>
+    f = open("output.txt" "w" , encoding="utf-8")
+FileNotFoundError: [Errno 2] No such file or directory: 'output.txtw'
+>>> f = open("absent_list.txt", "w", encoding="utf-8")
+>>> f.write("mra05265")
+8
+>>> f.write("mra05267")
+8
+>>> close()
+Traceback (most recent call last):
+  File "<python-input-38>", line 1, in <module>
+    close()
+    ^^^^^
+NameError: name 'close' is not defined
+>>> f = open("absent_list.txt", "w", encoding="utf-8")
+>>> f.write("mra05265")
+8
+>>> f.write("mra05267")
+8
+>>> f.close()
+>>> df = open("absent_list.txt", "r", encoding="utf-8")
+>>> df.read()
+'mra05265mra05267'
+>>> df = open("absent_list.txt", "r", encoding="utf-8")
+>>> df.read()
+'mra05265mra05267'
+>>> f = open("absent_list.txt", "w", encoding="utf-8")
+>>> f.write("mra05265")
+8
+>>> f.write("mra05267\n")
+9
+>>> f.write("mra05265\n")
+9
+>>> f.close()
+>>> f = open("log.txt", "a")
+>>> f.write("new entry at end\n")
+17
+>>> f.close()
+>>> f = open("log.txt", "a")
+>>> f.write("this is a demo text broo")
+24
+>>> f.close()
+>>> print(f.closed)
+True
+>>> os.path:
+  File "<python-input-59>", line 1
+    os.path:
+            ^
+SyntaxError: invalid syntax
+>>> import os
+>>> if os.path.exists("main.txt"):
+...     print("yes exists")
+... else:
+...     print("not exists")
+...
+yes exists
+>>>
+>>> import os
+>>> if os.path.existis("log.txt"):
+...     else:
+...         print("not exists")
+...
+  File "<python-input-64>", line 2
+    else:
+    ^^^^
+SyntaxError: invalid syntax
+>>> if os.path.exists("log.txt"):
+...     print("yes exists")
+... else:
+...     print("not exists")
+...
+yes exists
+>>> if os.path.exists("main.txt"):
+...     print("yes exists")
+...     if os.path.exists("log.txt"):
+...         print("yes exists")
+...     else:
+...         print("not exists")
+... else:
+...     print("not exists")
+...
+yes exists
+yes exists
+>>> if os.path.exists(r"D:\demo2\files2.txt"):
+...     print("yes exists")
+...     if os.path.exists("log.txt"):
+...         print("yes exists")
+...     else:
+...         print("not exists")
+... else:
+...     print("not exists")
+...
+yes exists
+yes exists
+>>> if os.path.exists(r"D:\demo2\files3.txt"):
+...     print("yes exists")
+...     if os.path.exists("log.txt"):
+...         print("yes exists")
+...     else:
+...         print("not exists")
+... else:
+...     print("not exists")
+...
+not exists
